@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "knowledgebuilder": {
+      "command": "python",
+      "args": ["-m", "src.server"],
+      "cwd": "/path/to/knowledgebuilder-mcp",
+      "env": {
+        "KB_ROOT": "~/knowledgebases",
+        "GEMINI_API_KEY": "",
+        "XAI_API_KEY": "",
+        "NIM_API_KEY": "",
+        "OPENAI_API_KEY": "",
+        "ANTHROPIC_API_KEY": ""
+      }
+    }
+  }
+}
